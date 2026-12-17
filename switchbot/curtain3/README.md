@@ -20,7 +20,7 @@ https://github.com/handlename/nature-home-device-extension-macros/blob/main/swit
 
 - サービス `cba20d00-224d-11e6-9fb8-0002a5d5c51b` のキャラクタリスティック `cba20002-224d-11e6-9fb8-0002a5d5c51b` にコマンドを書き込みます (応答ありの書き込み `WRITE_REQUEST`)
 - 各マクロは単体用のコマンドを 1 つだけ送ります。コマンドは [pySwitchbot](https://github.com/sblibs/pySwitchbot/blob/master/switchbot/devices/curtain.py) の単体用のものです
-- pySwitchbot のように連結用のコマンド (`570F450105FF..`) を続けて送ると、閉めるが動きませんでした。単体で送るとどちらのコマンドでも動きます
+- pySwitchbot は単体用と連結用 (`570F450105FF..`) の 2 つを続けて送りますが、カーテン 1 台ならどちらか 1 つで動きます
 - 最後のバイトが位置 (0x00〜0x64 = 0〜100%) です。たとえば `570F4501010132` で 50% の位置に動きます
 
 ## 注意
