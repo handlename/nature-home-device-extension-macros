@@ -4,11 +4,11 @@ SwitchBot カーテン3 を Nature Remo の機器拡張マクロで操作する�
 
 ## マクロ
 
-| ファイル | 動作 | 1 つ目のコマンド | 2 つ目のコマンド |
-| --- | --- | --- | --- |
-| [open.xml](open.xml) | 開ける | `570F4501010100` | `570F450105FF00` |
-| [close.xml](close.xml) | 閉める | `570F4501010164` | `570F450105FF64` |
-| [stop.xml](stop.xml) | 止める | `570F45010001` | `570F450100FF` |
+| ファイル | 動作 | コマンド |
+| --- | --- | --- |
+| [open.xml](open.xml) | 開ける | `570F4501010100` |
+| [close.xml](close.xml) | 閉める | `570F4501010164` |
+| [stop.xml](stop.xml) | 止める | `570F45010001` |
 
 ボタンに入れる URL の例:
 
@@ -19,7 +19,9 @@ https://github.com/handlename/nature-home-device-extension-macros/blob/main/swit
 ## しくみ
 
 - サービス `cba20d00-224d-11e6-9fb8-0002a5d5c51b` のキャラクタリスティック `cba20002-224d-11e6-9fb8-0002a5d5c51b` にコマンドを書き込みます (応答ありの書き込み `WRITE_REQUEST`)
-- 各マクロは単体用と連結用の 2 つのコマンドを 300ms 間隔で送ります。送り方は [pySwitchbot](https://github.com/sblibs/pySwitchbot/blob/master/switchbot/devices/curtain.py) に合わせています
+- 各マクロは単体用のコマンドを 1 つだけ送ります。コマンドは [pySwitchbot](https://github.com/sblibs/pySwitchbot/blob/master/switchbot/devices/curtain.py) の単体用のものです
+- pySwitchbot のように連結用のコマンド (`570F450105FF..`) を続けて送ると、閉めるが動きませんでした。単体で送るとどちらのコマンドでも動きます
+- 最後のバイトが位置 (0x00〜0x64 = 0〜100%) です。たとえば `570F4501010132` で 50% の位置に動きます
 
 ## 注意
 

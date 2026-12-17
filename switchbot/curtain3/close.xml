@@ -4,7 +4,5 @@
          <property name="WRITE" requirement="MANDATORY"/>
       </assert-characteristic>
    </assert-service>
-   <write description="Close curtain (single device)" characteristic-uuid="cba20002-224d-11e6-9fb8-0002a5d5c51b" service-uuid="cba20d00-224d-11e6-9fb8-0002a5d5c51b" value="570F4501010164" type="WRITE_REQUEST"/>
-   <sleep description="Wait" timeout="300"/>
-   <write description="Close curtain (device chain)" characteristic-uuid="cba20002-224d-11e6-9fb8-0002a5d5c51b" service-uuid="cba20d00-224d-11e6-9fb8-0002a5d5c51b" value="570F450105FF64" type="WRITE_REQUEST"/>
+   <write description="Close curtain" characteristic-uuid="cba20002-224d-11e6-9fb8-0002a5d5c51b" service-uuid="cba20d00-224d-11e6-9fb8-0002a5d5c51b" value="570F4501010164" type="WRITE_REQUEST"/>
 </macro>
