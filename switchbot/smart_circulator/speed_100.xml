@@ -1,0 +1,8 @@
+<macro name="Speed 100" icon="PLAY">
+   <assert-service description="SwitchBot service" uuid="cba20d00-224d-11e6-9fb8-0002a5d5c51b">
+      <assert-characteristic description="SwitchBot command characteristic" uuid="cba20002-224d-11e6-9fb8-0002a5d5c51b">
+         <property name="WRITE" requirement="MANDATORY"/>
+      </assert-characteristic>
+   </assert-service>
+   <write description="Set fan speed to 100%" characteristic-uuid="cba20002-224d-11e6-9fb8-0002a5d5c51b" service-uuid="cba20d00-224d-11e6-9fb8-0002a5d5c51b" value="570F41030264" type="WRITE_REQUEST"/>
+</macro>

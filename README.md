@@ -28,6 +28,7 @@ https://github.com/handlename/nature-home-device-extension-macros/blob/main/<pat
 | 機器 | ディレクトリ | 動作 |
 | --- | --- | --- |
 | SwitchBot カーテン3 | [switchbot/curtain3/](switchbot/curtain3/) | 開ける / 閉める / 止める |
+| SwitchBot スマートサーキュレーター | [switchbot/smart_circulator/](switchbot/smart_circulator/) | 電源 / 風量 / モード / 首振り |
 
 各機器のコマンドや注意点は、機器別ディレクトリの README.md を参照してください。
 
